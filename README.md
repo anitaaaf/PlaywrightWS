@@ -1,0 +1,2 @@
+# PlaywrightWS
+Workshop of Playwright
